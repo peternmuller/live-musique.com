@@ -1,0 +1,3 @@
+baseURL = 'https://live-musique.com/'
+locale = 'en-us'
+title = 'Live-MUSIQUE.com'
