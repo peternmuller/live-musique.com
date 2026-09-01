@@ -1,0 +1,12 @@
+assets/jsconfig.json
+public/
+resources/_gen/
+.hugo_build.lock
+hugo_stats.json
+
+_vendor/
+
+node_modules/
+package-lock.json
+
+packages/
